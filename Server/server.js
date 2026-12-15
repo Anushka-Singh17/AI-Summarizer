@@ -24,7 +24,7 @@ app.post("/api/summarize", async (req, res) => {
   try {
     const response = await ai.models.generateContent({
       model: "gemini-3.8-flash",
-      contents: `Tum ek teacher ho. Is text ko 3 simple bullet points mein samjhao:\n${text}`
+      contents: `Tum ek teacher ho. Is text ko 3 simple bullet points mein samjhao and it should be precised:\n${text}`
     });
 
     res.json({
